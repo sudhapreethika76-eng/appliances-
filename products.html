@@ -1,0 +1,231 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>appliance store</title>
+
+    <style>
+        /* CARD IMAGE CENTER */
+        .card img {
+            display: block;
+            margin: auto;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color:plum;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-around;
+            max-width: 1000px;
+            margin: auto;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-col {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .footer-col ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-col ul li a {
+            color: black;
+            text-decoration: underline;
+        }
+
+        .footer-col ul li a:hover {
+            background-color: rgb(43, 144, 226);
+            padding: 3px;
+            border-radius: 2px;
+        }
+
+       @media (max-width: 768px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header h2 {
+        font-size:5px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .head-href {
+        padding: 8px;
+    }
+
+    .footer {
+        font-size:10px;
+    }
+
+}
+        
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-info">
+    <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="#">NESTA</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="products.html">products</a></li>
+                <li class="nav-item"><a class="nav-link" href="about us.html">About us</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact us.html">Contact us</a></li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                        Categories
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Electronic items</a></li>
+                        <li><a class="dropdown-item" href="#">kitchen Appliances</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Search">
+                <button class="btn btn-outline-success">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+<!-- MENU -->
+<div class="container mt-4">
+    <h4 style="text-align: center; text-decoration: underline; color: blue;">PRODUCTS</h4>
+    <h4 >MEGA OFFERS</h4>
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="full image.jpg" class="d-block w-100" alt="...">
+    </div>
+    
+  </div>
+</div>
+<div class="card">
+  <div class="card-body">
+    <h4 style="background-color: aquamarine;">
+    HURRY!!! Offers valid till Pongal......</h4>
+  </div>
+</div>
+<br>
+
+    
+
+    <div class="row justify-content-center g-4">
+
+        <!-- CARD 1 -->
+        <div class="col-md-3">
+            <div class="card">
+                <img src="product tv image.webp" class="img-fluid mt-2">
+                <div class="card-body text-center">
+                    <h5>SONY LED TV</h5>
+                    <a href="#" class="btn btn-primary">₹40000</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="col-md-3">
+            <div class="card">
+                <img src="ac image.avif" class="img-fluid mt-2">
+                <div class="card-body text-center">
+                    <h5>SAMSUNG BESPOKE AI AC</h5>
+                    <a href="#" class="btn btn-primary">₹30000</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="col-md-3">
+            <div class="card">
+                <img src="fride image.avif" class="img-fluid mt-2">
+                <div class="card-body text-center">
+                    <h5>LG Refrigerator</h5>
+                    <a href="#" class="btn btn-primary">₹25000</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- CARD 4 -->
+        <div class="col-md-3">
+            <div class="card">
+                <img src="micro image.jpg" class="img-fluid mt-2">
+                <div class="card-body text-center">
+                    <h5>IFB SOLO MICROWAVE OVEN</h5>
+                    <a href="#" class="btn btn-primary">₹8000</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-col">
+            <h4>About us</h4>
+            <p>Your trusted destination for quality home& kitchen appliances..</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Opening Hours</h4>
+            <ul>
+                <li>Mon–Fri: 8AM–10PM</li>
+                <li>Sat–Sun: closed</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Email: nesta@gmail.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Twitter | Instagram</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
